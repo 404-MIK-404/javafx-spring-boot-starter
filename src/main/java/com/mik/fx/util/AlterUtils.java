@@ -4,11 +4,14 @@ package com.mik.fx.util;
 import javafx.scene.control.Alert;
 import javafx.scene.control.ButtonBar;
 import javafx.scene.control.ButtonType;
+import lombok.experimental.UtilityClass;
 
 import java.util.Optional;
 
-public final class AlterUtils {
 
+@UtilityClass
+@Deprecated
+public final class AlterUtils {
 
     public static Optional<ButtonType> buildAlter(Alert.AlertType type, String title, String header, String content) {
         Alert alert = new Alert(type);
