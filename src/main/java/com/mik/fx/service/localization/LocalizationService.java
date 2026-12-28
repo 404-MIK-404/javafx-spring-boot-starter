@@ -1,4 +1,4 @@
-package com.mik.fx.localization;
+package com.mik.fx.service.localization;
 
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;

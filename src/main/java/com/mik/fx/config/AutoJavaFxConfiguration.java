@@ -1,9 +1,11 @@
 package com.mik.fx.config;
 
 
+import com.mik.fx.properties.ImageProperties;
 import com.mik.fx.properties.LocalizationProperties;
 import com.mik.fx.service.FxTestingService;
-import com.mik.fx.localization.LocalizationService;
+import com.mik.fx.service.localization.LocalizationService;
+import javafx.application.HostServices;
 import javafx.beans.property.ObjectProperty;
 import javafx.beans.property.SimpleObjectProperty;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
@@ -18,7 +20,7 @@ import java.util.ResourceBundle;
 
 @AutoConfiguration
 @ConditionalOnClass(name = "javafx.application.Application")
-@EnableConfigurationProperties(LocalizationProperties.class)
+@EnableConfigurationProperties(value = {LocalizationProperties.class, ImageProperties.class })
 @ConditionalOnProperty(prefix = "spring.fx", name = "enabled", havingValue = "true", matchIfMissing = true)
 public class AutoJavaFxConfiguration {
 

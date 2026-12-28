@@ -8,9 +8,8 @@ import lombok.experimental.UtilityClass;
 
 import java.util.Optional;
 
-
-@UtilityClass
 @Deprecated
+@UtilityClass
 public final class AlterUtils {
 
     public static Optional<ButtonType> buildAlter(Alert.AlertType type, String title, String header, String content) {
